@@ -4,4 +4,6 @@
 
 The paper answers the remaining generic global variance identification question at Ledermann equality. In every remaining pair a nonempty open set exhibits multiple admissible positive variance diagonals, and another nonempty open set exhibits uniqueness.
 
-The argument has undergone internal mathematical review. External peer review and formalization are pending. The [literature audit](audits/public_safe_reports/LITERATURE_AUDIT.md) distinguishes earlier local and algebraic results from the real global statement.
+The argument has undergone internal mathematical review. External peer review is pending. The [literature audit](audits/public_safe_reports/LITERATURE_AUDIT.md) distinguishes earlier local and algebraic results from the real global statement.
+
+In every finite size, two real symmetric matrices agreeing as quadratic forms on each coordinate vector and on each distinct pair sum coincide. These are exactly the good-frame probes used in the regularity argument. The good-plane density and the constructions of open sets of uniqueness and ambiguity, including the triangular-loading conclusion, are in the manuscript. [Lean coverage](formal/closing/README.md)

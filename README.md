@@ -1,6 +1,7 @@
 # Variance identifiability at the Ledermann bound
 
 [![Repository verification](https://github.com/DannyExperiments/ledermann-bound-variance-identifiability/actions/workflows/verify.yml/badge.svg?branch=main)](https://github.com/DannyExperiments/ledermann-bound-variance-identifiability/actions/workflows/verify.yml) [![Replay verification](https://github.com/DannyExperiments/ledermann-bound-variance-identifiability/actions/workflows/replay.yml/badge.svg?branch=main)](https://github.com/DannyExperiments/ledermann-bound-variance-identifiability/actions/workflows/replay.yml) [![PDF build](https://github.com/DannyExperiments/ledermann-bound-variance-identifiability/actions/workflows/pdf.yml/badge.svg?branch=main)](https://github.com/DannyExperiments/ledermann-bound-variance-identifiability/actions/workflows/pdf.yml)
+[![Partial Lean verification](https://github.com/DannyExperiments/ledermann-bound-variance-identifiability/actions/workflows/lean.yml/badge.svg?branch=main)](https://github.com/DannyExperiments/ledermann-bound-variance-identifiability/actions/workflows/lean.yml)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24570450.svg)](https://doi.org/10.5281/zenodo.24570450)
 
 At every remaining Ledermann equality pair, the real factor model has an open set where the positive diagonal variances are unique and another open set where at least two different positive diagonals give the same covariance. Thus generic global identifiability fails, both for unrestricted loadings and after triangular normalization up to column signs. The result covers nullity m ≥ 4, beginning with 10 observed variables and 6 factors.
@@ -22,3 +23,7 @@ The question is in [Sturma et al., Theorem 3.7 and Example 3.8](https://doi.org/
 [Mathematical audit](audits/public_safe_reports/MATHEMATICAL_AUDIT.md) · [Literature audit](audits/public_safe_reports/LITERATURE_AUDIT.md) · [Scope](CLAIM_SCOPE_AND_LIMITATIONS.md) · [AI disclosure](AI_DISCLOSURE.md) · [Status](STATUS.md)
 
 [Release v1.0.0](https://github.com/DannyExperiments/ledermann-bound-variance-identifiability/releases/tag/v1.0.0) · [Version DOI](https://doi.org/10.5281/zenodo.24570450) · [Citation](CITATION.cff)
+
+## Partial Lean verification
+
+In every finite size, two real symmetric matrices agreeing as quadratic forms on each coordinate vector and on each distinct pair sum coincide. These are exactly the good-frame probes used in the regularity argument. The good-plane density and the constructions of open sets of uniqueness and ambiguity, including the triangular-loading conclusion, are in the manuscript. [Formal statement and replay](formal/closing/README.md)
